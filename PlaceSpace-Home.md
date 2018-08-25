@@ -12,6 +12,6 @@ An example usage would be:
 
 `User> java -jar PlaceGenerator.jar -i ccTiles.csv -o testFolder -t 20000`
 
-It could be possible to implement a Slideshow View app that works off the csv data directly.  The java implementation would take 5 seconds to render the very first to very last pixel change.  If the load process made a few static images throughout the timelapse and then only rendered from the closest static image in that past to the point requested based on the csv file, it could still look instantaneous when the user clicked a random place in the time line and one close to the end.
+It could be possible to implement a Slideshow View app that works off the csv data directly.  The java implementation would take 5 seconds to render the very first to very last pixel change.  If the load process made a few static images throughout the timelapse and then only rendered from the closest static image in the past to the point requested based on the csv file, it could still look instantaneous when the user clicked a random place in the time line and one close to the end.
 
 I wasn't the first person to do all this I found out, but it's done now anyway.  I found a comment at https://www.reddit.com/r/place/comments/65x14m/place_time_lapse_and_data_from_start_to_finish/ indicating someone has already done what I did in python.  It is a fun exercise if not an original one.
