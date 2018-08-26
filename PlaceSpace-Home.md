@@ -8,6 +8,7 @@ Download PlaceSlideshow (macOs X app) to view the extracted frames as a timelaps
 https://drive.google.com/open?id=10uP2dp2pn9cvXlJI83eh57RcEBCb2wli
 
 Alternatively, you can use the explore.html document at the root of the repo to explore a set of PNG files in a web browser.  It is a modified version of the explore.html that comes in the spacescience tech bundle.
+
 /TL;DR;
 
 I had a great time participating in r/place.  I didn't really do anything special during the event.  I think I maintained the rainbow and the skyrim logo.  When it ended, I wanted to see it front to back and take snippets I liked about it.  I couldn't find any free software that worked how I wanted. Years later I made the PlaceSlideshow to show me the png's I downloaded from https://archive.org/details/PLACE-SNAPSHOTS with a timeline slider so I could see any point at an instant and a slideshow feature with a fps throttle slider.  It worked pretty well, but there were splotches in the source pictures.  They start a ways into the event, and there are places where frames were dropped, or came in all black, or froze for periods of time.
