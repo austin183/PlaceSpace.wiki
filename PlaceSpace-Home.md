@@ -4,7 +4,7 @@ https://drive.google.com/open?id=1-vlJyLS_F0e6sDtLHGPYbHOoG5CaXRgU
 Download PlaceGenerator jar to extract a number of frames from the place timelapse and put them in a folder as PNG files (long process)
 https://drive.google.com/open?id=1Xnqg3lpI45ssu13irBNX_u8aHwX91Ebd
 
-Download PlaceSlideshow (macOs X app) to view the extracted frames as a timelapse or slideshow and export portions as animated GIFS
+Download PlaceSlideshow (macOs X app) [Wiki Page](https://github.com/austin183/PlaceSpace/wiki/PlaceSlideShow---The-Mac-Place-Viewer) to view the extracted frames as a timelapse or slideshow and export portions as animated GIFS
 https://drive.google.com/open?id=10uP2dp2pn9cvXlJI83eh57RcEBCb2wli
 
 Alternatively, you can use the explore.html document at the root of the repo to explore a set of PNG files in a web browser.  It is a modified version of the explore.html that comes in the spacescience tech bundle.
