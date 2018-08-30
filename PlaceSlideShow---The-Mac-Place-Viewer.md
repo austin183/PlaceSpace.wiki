@@ -41,7 +41,7 @@ View Menu
 * Move Right - Scroll the image right by 10 pixels
 
 Window
-Typical Mac Window options
+* Typical Mac Window options
 
 Help
-Nothing
+* Nothing
