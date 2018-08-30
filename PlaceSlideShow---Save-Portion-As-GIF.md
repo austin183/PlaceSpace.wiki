@@ -7,4 +7,4 @@ Saving a GIF comes with several options:
 * Width and Height - How much of the image should be saved
 * Scale - How much bigger or smaller should the GIF be compared to the original box.
 
-The options will auto populate using info from the Main Viewer other than the Start and Stop Indexes to make it easier to get "What you see is what you get" results for the GIFs, although I have some work to do to get live feedback and to capture the final frame requested regardless of the Skip Frames value.
+The options will auto populate using info from the Main Viewer other than the Start and Stop Indexes to make it easier to get "What you see is what you get" results for the GIFs, although I have some work to do to get live feedback.
