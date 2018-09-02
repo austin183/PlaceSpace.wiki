@@ -25,9 +25,6 @@ File Menu
 * Save Portion as GIF - [Wiki Page](https://github.com/austin183/PlaceSpace/wiki/PlaceSlideShow---Save-Portion-As-GIF)
 * Open this Image in Preview - Opens the currently shown image as a file in Preview.  Please be careful. Editing the photo in Preview before duplicating it elsewhere will alter the source image.  This option was added because it was a workaround to get dimensions for saving portions as GIFs.
 
-Edit Menu
-I should remove this
-
 View Menu
 * Show Tab bar - Doesn't do anything other than taking up space that the top of the window
 * Next (right key) - go to next image
