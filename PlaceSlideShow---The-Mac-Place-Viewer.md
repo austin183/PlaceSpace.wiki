@@ -22,8 +22,8 @@ scale - The factor which the image is magnified (less that 1 is zoomed out of th
 File Menu
 * Open - Open a folder to view images from
 * Close - Closes the Main window.  Kind of an app breaker right now, because there is not a way to reopen the window.  Whoops.
-* Save Portion as GIF - [Wiki Page](https://github.com/austin183/PlaceSpace/wiki/PlaceSlideShow---Save-Portion-As-GIF)
-* Open this Image in Preview - Opens the currently shown image as a file in Preview.  Please be careful. Editing the photo in Preview before duplicating it elsewhere will alter the source image.  This option was added because it was a workaround to get dimensions for saving portions as GIFs.
+* Save Portion as MP4 - [Wiki Page](https://github.com/austin183/PlaceSpace/wiki/PlaceSlideShow---Save-Portion-As-GIF)
+* Open this Image in Preview - Opens the currently shown image as a file in Preview.  Please be careful. Editing the photo in Preview before duplicating it elsewhere will alter the source image.  This option was added because it was a workaround to get dimensions for saving portions as MP4s.
 
 View Menu
 * Show Tab bar - Doesn't do anything other than taking up space that the top of the window
