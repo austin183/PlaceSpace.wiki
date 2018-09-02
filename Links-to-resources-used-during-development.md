@@ -1,0 +1,9 @@
+google.com - Googling names of classes and libraries from sample code provided clues on how to change things I had found to things I needed
+
+stackoverflow.com - Stackoverflow provided lots of hints and source code that I could jury rig into working for my use cases
+
+https://developer.apple.com/documentation - Although I found it often too cryptic to use on its own, it was full of excellent terms to google for further research
+
+https://gist.githubusercontent.com/JaleelNazir/ce17ac24ec99636a230b3de8a98d7000/raw/365bf085af2912e1c57e96261e9e8cb561445d6d/MovieWriter.swift - where I got the basic mp4 writer code
+
+https://www.raywenderlich.com/ - Where I found my first mac app building tutorial: https://www.raywenderlich.com/731-macos-development-for-beginners-part-1
