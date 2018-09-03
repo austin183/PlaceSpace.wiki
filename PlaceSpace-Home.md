@@ -13,7 +13,8 @@ Run a command where the Jar file is like:
 There are instructions built into the jar command, so leave it blank for more info.
 
 **Download PlaceSlideshow (macOs X app)** [View Wiki Page](https://github.com/austin183/PlaceSpace/wiki/PlaceSlideShow---The-Mac-Place-Viewer) to view the extracted frames as a timelapse or slideshow and [export portions as MP4 movies](https://github.com/austin183/PlaceSpace/wiki/PlaceSlideShow---Save-Portion-As-MP4)
-https://drive.google.com/open?id=10uP2dp2pn9cvXlJI83eh57RcEBCb2wli
+
+Link to the app: https://drive.google.com/open?id=10uP2dp2pn9cvXlJI83eh57RcEBCb2wli
 
 Alternatively, you can use the explore.html document at the root of the repo to explore a set of PNG files in a web browser.  It is a modified version of the explore.html that comes in the spacescience tech bundle.
 
