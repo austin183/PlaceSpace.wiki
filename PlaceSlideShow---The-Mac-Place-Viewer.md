@@ -1,5 +1,7 @@
 ### Main Window
-If you are starting up the PlaceSlideShow for the first time, it will ask you to open the folder with your place images, or any folder full of png files, specifically.  Once your select your folder, the viewer opens and displays the first image it finds from the folder.
+If you are starting up the PlaceSlideShow for the first time, it will ask you to open the folder with your place images, or any folder full of png files, specifically.  It will only read files from the User's Pictures folder because it is sandboxed to only have permissions in there.
+
+Once your select your folder, the viewer opens and displays the first image it finds from the folder.
 
 User Interactions
 Start/Stop Slideshow button (or press spacebar) - Show the images like a movie, moving along at the frames per second according to the position of the FPS Slider next to the button.  
