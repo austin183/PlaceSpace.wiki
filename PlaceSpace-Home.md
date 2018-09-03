@@ -3,7 +3,7 @@
 **Download a 65MB CSV file** for all the tile placements in order from the r/place weekend.
 https://drive.google.com/open?id=1-vlJyLS_F0e6sDtLHGPYbHOoG5CaXRgU
 
-**Download PlaceGenerator jar**  [Wiki Page](https://github.com/austin183/PlaceSpace/wiki/PlaceGenerator---Command-Line-Java-App) to extract a number of frames from the place timelapse and put them in a folder as PNG files (long process)
+**Download PlaceGenerator jar**  [View Wiki Page](https://github.com/austin183/PlaceSpace/wiki/PlaceGenerator---Command-Line-Java-App) to extract a number of frames from the place timelapse and put them in a folder as PNG files (long process)
 https://drive.google.com/open?id=1Xnqg3lpI45ssu13irBNX_u8aHwX91Ebd
 
 Run a command where the Jar file is like:
