@@ -1,8 +1,16 @@
-TL;DR; - **Download a 65MB CSV file** for all the tile placements in order from the r/place weekend.
+Instructions to get going
+
+**Download a 65MB CSV file** for all the tile placements in order from the r/place weekend.
 https://drive.google.com/open?id=1-vlJyLS_F0e6sDtLHGPYbHOoG5CaXRgU
 
 **Download PlaceGenerator jar** to extract a number of frames from the place timelapse and put them in a folder as PNG files (long process)
 https://drive.google.com/open?id=1Xnqg3lpI45ssu13irBNX_u8aHwX91Ebd
+
+Run a command where the Jar file is like:
+
+`User> java -jar PlaceGenerator.jar -i ccTiles.csv -o testFolder -t 20000`
+
+There are instructions built into the jar command, so leave it blank for more info.
 
 **Download PlaceSlideshow (macOs X app)** [View Wiki Page](https://github.com/austin183/PlaceSpace/wiki/PlaceSlideShow---The-Mac-Place-Viewer) to view the extracted frames as a timelapse or slideshow and export portions as animated GIFS
 https://drive.google.com/open?id=10uP2dp2pn9cvXlJI83eh57RcEBCb2wli
