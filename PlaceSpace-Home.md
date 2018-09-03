@@ -1,4 +1,4 @@
-Instructions to get going
+### Instructions to get going
 
 **Download a 65MB CSV file** for all the tile placements in order from the r/place weekend.
 https://drive.google.com/open?id=1-vlJyLS_F0e6sDtLHGPYbHOoG5CaXRgU
