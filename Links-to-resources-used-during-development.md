@@ -1,7 +1,7 @@
 ### My documented struggles
 [Adding Help to a MacOs app](https://github.com/austin183/PlaceSpace/wiki/Helpful-Notes-about-obstacles)
 
-
+### General resources and links
 google.com - Googling names of classes and libraries from sample code provided clues on how to change things I had found to things I needed
 
 stackoverflow.com - Stackoverflow provided lots of hints and source code that I could jury rig into working for my use cases
