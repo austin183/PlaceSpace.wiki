@@ -5,7 +5,7 @@ http://swiftrien.blogspot.com/2015/06/adding-apple-help-to-os-x-application.html
 https://developer.apple.com/library/archive/documentation/Carbon/Conceptual/ProvidingUserAssitAppleHelp/user_help_intro/user_assistance_intro.html - Apple's documentation on adding Help
 
 ## Instructions to get a basic HTML file to show up from the Help Menu Item
-Note: These instructions are untested, but I think they will work.  I would like to develop a parameterized script to create the basic folder structure and the info.plist file and files named from the parameters.  Until then!
+Note: These instructions are untested, but I think they will work.  I followed something extremely similar last night, and now I get something from the Help Menu Item.  WIP.  Your mileage may vary.  Other disclaimers...  I would like to develop a parameterized script to create the basic folder structure and the info.plist file and files named from the parameters.  Until then!
 
 1. Copy the PlaceSlideShow.help folder at https://github.com/austin183/PlaceSpace/tree/master/PlaceSlideShow/SupportFiles/PlaceSlideShow.help and all its contents to your XCode Project folder under a SupportFiles folder
 2. Mac OS may read the .help on the end of the folder and decide to treat it like a .app folder.  You can get into it from the Finder by Right Clicking on it and choosing Show Package Contents from there, you can see the Contents folder
