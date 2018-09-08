@@ -1,5 +1,4 @@
-### My documented struggles
-[Adding Help to a MacOs app](https://github.com/austin183/PlaceSpace/wiki/Helpful-Notes-about-obstacles)
+[My documented struggles](https://github.com/austin183/PlaceSpace/wiki/Helpful-Notes-about-obstacles)
 
 ### General resources and links
 google.com - Googling names of classes and libraries from sample code provided clues on how to change things I had found to things I needed
