@@ -25,3 +25,5 @@ Note: These instructions are untested, but I think they will work.  I followed s
 6. Also while on the root project in the Project Navigator, you can see the settings for the project.  Go to the Build Phases section
 * Expand Copy Bundle Resources
 * Click the plus, and choose to add the project.help item from your project
+
+If everything is good, you should now be able to start up your app, Click the Help Menu Item, and get a Help page in a new window.  Good luck!!
